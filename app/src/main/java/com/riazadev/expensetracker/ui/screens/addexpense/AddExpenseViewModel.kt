@@ -53,7 +53,7 @@ class AddExpenseViewModel @Inject constructor(
                     it.copy(
                         id = expense.id,
                         title = expense.title,
-                        amount = (expense.amountCents / 100.0).toString().replace('.', ','),
+                        amount = Formatters.centsToInput(expense.amountCents),
                         category = expense.category,
                         dateEpochDay = expense.dateEpochDay,
                         note = expense.note.orEmpty()
