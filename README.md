@@ -1,5 +1,7 @@
 # 💰 Expense Tracker
 
+[![CI](https://github.com/riazadev/expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/riazadev/expense-tracker/actions/workflows/ci.yml)
+
 App Android nativa para registrar y analizar gastos personales. **100% offline**: todos los datos viven en el dispositivo mediante Room, sin backend ni conexión necesaria.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
